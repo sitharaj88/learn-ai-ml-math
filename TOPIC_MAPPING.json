@@ -1,0 +1,1252 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "lastUpdated": "2025-01-15",
+    "description": "Topic mapping for ML/AI Mathematics Curriculum",
+    "totalTopics": 28
+  },
+  "topics": {
+    "beginner": [
+      {
+        "id": "beg-basic-algebra",
+        "title": "Basic Algebra",
+        "category": "beginner",
+        "order": 1,
+        "description": "Fundamental algebraic concepts essential for understanding ML algorithms, including equations, inequalities, and algebraic manipulation.",
+        "prerequisites": [],
+        "relatedTopics": [
+          "beg-functions-graphs",
+          "beg-linear-algebra-fundamentals"
+        ],
+        "estimatedReadingTime": "4 hours",
+        "learningObjectives": [
+          "Master algebraic operations and simplification techniques",
+          "Understand and solve linear and quadratic equations",
+          "Work with inequalities and systems of equations",
+          "Apply algebraic concepts to ML-related problems"
+        ],
+        "keyConcepts": [
+          "Variables, constants, and coefficients",
+          "Order of operations (PEMDAS)",
+          "Linear equations and inequalities",
+          "Quadratic equations (factoring, quadratic formula)",
+          "Systems of linear equations",
+          "Exponents and logarithms",
+          "Polynomials and their operations"
+        ],
+        "mlApplications": [
+          "Understanding loss functions as algebraic expressions",
+          "Solving for parameters in simple models",
+          "Feature scaling and normalization equations",
+          "Understanding activation function equations"
+        ]
+      },
+      {
+        "id": "beg-functions-graphs",
+        "title": "Functions and Graphs",
+        "category": "beginner",
+        "order": 2,
+        "description": "Understanding functions as mappings between inputs and outputs, with emphasis on visualization and interpretation.",
+        "prerequisites": ["beg-basic-algebra"],
+        "relatedTopics": [
+          "beg-basic-algebra",
+          "beg-derivatives",
+          "beg-basic-optimization"
+        ],
+        "estimatedReadingTime": "3 hours",
+        "learningObjectives": [
+          "Define and identify different types of functions",
+          "Understand domain and range concepts",
+          "Visualize functions through graphs",
+          "Compose and transform functions",
+          "Recognize function behavior patterns"
+        ],
+        "keyConcepts": [
+          "Function notation: f(x)",
+          "Domain and range",
+          "Linear, quadratic, polynomial, exponential, and logarithmic functions",
+          "Function composition: (f ∘ g)(x) = f(g(x))",
+          "Function transformations (shifts, stretches, reflections)",
+          "Inverse functions",
+          "Piecewise functions"
+        ],
+        "mlApplications": [
+          "Activation functions in neural networks (ReLU, sigmoid, tanh)",
+          "Loss functions as mappings from predictions to errors",
+          "Understanding how model outputs relate to inputs",
+          "Visualizing decision boundaries"
+        ]
+      },
+      {
+        "id": "beg-derivatives",
+        "title": "Derivatives",
+        "category": "beginner",
+        "order": 3,
+        "description": "Calculus fundamentals focusing on rates of change, essential for understanding optimization algorithms in ML.",
+        "prerequisites": ["beg-functions-graphs"],
+        "relatedTopics": [
+          "beg-functions-graphs",
+          "beg-integrals",
+          "beg-basic-optimization",
+          "int-multivariate-calculus"
+        ],
+        "estimatedReadingTime": "5 hours",
+        "learningObjectives": [
+          "Understand the concept of derivatives as rates of change",
+          "Compute derivatives using basic rules",
+          "Interpret derivatives geometrically and physically",
+          "Apply derivatives to optimization problems",
+          "Understand partial derivatives for multivariable functions"
+        ],
+        "keyConcepts": [
+          "Definition of derivative: f'(x) = lim_{h→0} [f(x+h) - f(x)]/h",
+          "Power rule, product rule, quotient rule",
+          "Chain rule for composite functions",
+          "Derivatives of common functions (polynomial, exponential, logarithmic, trigonometric)",
+          "Higher-order derivatives",
+          "Partial derivatives: ∂f/∂x_i",
+          "Gradient as vector of partial derivatives"
+        ],
+        "mlApplications": [
+          "Gradient descent optimization",
+          "Backpropagation in neural networks",
+          "Computing gradients for loss functions",
+          "Understanding sensitivity of model outputs to inputs"
+        ]
+      },
+      {
+        "id": "beg-integrals",
+        "title": "Integrals",
+        "category": "beginner",
+        "order": 4,
+        "description": "Introduction to integration as accumulation and area under curves, with applications in probability and ML.",
+        "prerequisites": ["beg-derivatives"],
+        "relatedTopics": [
+          "beg-derivatives",
+          "beg-probability-basics",
+          "int-probability-distributions"
+        ],
+        "estimatedReadingTime": "4 hours",
+        "learningObjectives": [
+          "Understand integrals as accumulation and area",
+          "Compute basic definite and indefinite integrals",
+          "Apply the Fundamental Theorem of Calculus",
+          "Use integration for probability calculations",
+          "Understand integration techniques"
+        ],
+        "keyConcepts": [
+          "Definite integrals: ∫_a^b f(x) dx",
+          "Indefinite integrals and antiderivatives",
+          "Fundamental Theorem of Calculus",
+          "Integration techniques (substitution, integration by parts)",
+          "Area under curves",
+          "Cumulative distribution functions"
+        ],
+        "mlApplications": [
+          "Computing probabilities from probability density functions",
+          "Understanding expected values as integrals",
+          "Calculating areas under ROC curves",
+          "Understanding continuous probability distributions"
+        ]
+      },
+      {
+        "id": "beg-probability-basics",
+        "title": "Probability Basics",
+        "category": "beginner",
+        "order": 5,
+        "description": "Fundamental probability concepts essential for understanding uncertainty in ML models and algorithms.",
+        "prerequisites": [],
+        "relatedTopics": [
+          "beg-statistics-basics",
+          "int-probability-distributions",
+          "int-statistical-inference"
+        ],
+        "estimatedReadingTime": "4 hours",
+        "learningObjectives": [
+          "Understand basic probability terminology and axioms",
+          "Compute probabilities of simple and compound events",
+          "Apply conditional probability and Bayes' theorem",
+          "Understand independence and dependence",
+          "Work with discrete probability distributions"
+        ],
+        "keyConcepts": [
+          "Sample spaces and events",
+          "Probability axioms",
+          "Conditional probability: P(A|B) = P(A∩B)/P(B)",
+          "Bayes' theorem: P(A|B) = P(B|A)P(A)/P(B)",
+          "Independent and dependent events",
+          "Law of total probability",
+          "Discrete random variables",
+          "Expected value and variance"
+        ],
+        "mlApplications": [
+          "Understanding probabilistic models",
+          "Naive Bayes classification",
+          "Computing likelihoods",
+          "Understanding uncertainty in predictions"
+        ]
+      },
+      {
+        "id": "beg-statistics-basics",
+        "title": "Statistics Basics",
+        "category": "beginner",
+        "order": 6,
+        "description": "Descriptive and inferential statistics fundamentals for understanding data and model performance.",
+        "prerequisites": ["beg-probability-basics"],
+        "relatedTopics": [
+          "beg-probability-basics",
+          "int-probability-distributions",
+          "int-statistical-inference",
+          "int-regression-analysis"
+        ],
+        "estimatedReadingTime": "5 hours",
+        "learningObjectives": [
+          "Compute and interpret descriptive statistics",
+          "Understand measures of central tendency and dispersion",
+          "Work with common probability distributions",
+          "Understand sampling and estimation",
+          "Interpret confidence intervals"
+        ],
+        "keyConcepts": [
+          "Mean, median, mode",
+          "Variance and standard deviation: σ² = (1/n)∑(x_i - μ)²",
+          "Covariance and correlation",
+          "Normal distribution: N(μ, σ²)",
+          "Binomial and Poisson distributions",
+          "Sampling distributions",
+          "Central Limit Theorem",
+          "Confidence intervals"
+        ],
+        "mlApplications": [
+          "Feature scaling and normalization",
+          "Understanding data distributions",
+          "Model evaluation metrics",
+          "Statistical significance testing",
+          "Understanding bias-variance tradeoff"
+        ]
+      },
+      {
+        "id": "beg-linear-algebra-fundamentals",
+        "title": "Linear Algebra Fundamentals",
+        "category": "beginner",
+        "order": 7,
+        "description": "Vectors, matrices, and operations essential for representing and manipulating data in ML.",
+        "prerequisites": ["beg-basic-algebra"],
+        "relatedTopics": [
+          "beg-basic-algebra",
+          "beg-basic-optimization",
+          "int-advanced-linear-algebra"
+        ],
+        "estimatedReadingTime": "6 hours",
+        "learningObjectives": [
+          "Understand vectors and vector operations",
+          "Work with matrices and matrix operations",
+          "Solve systems of linear equations",
+          "Understand vector spaces and linear transformations",
+          "Apply linear algebra to ML problems"
+        ],
+        "keyConcepts": [
+          "Vectors: definition, notation, and operations",
+          "Vector addition and scalar multiplication",
+          "Dot product: a·b = Σ a_i b_i",
+          "Vector norms: L₁, L₂, L∞",
+          "Matrices: definition and operations",
+          "Matrix multiplication",
+          "Transpose: A^T",
+          "Identity matrix and inverse matrix",
+          "Systems of linear equations",
+          "Linear independence and basis"
+        ],
+        "mlApplications": [
+          "Representing datasets as matrices",
+          "Computing similarity measures (dot products)",
+          "Linear transformations in neural networks",
+          "Solving linear regression analytically",
+          "Understanding principal component analysis basics"
+        ]
+      },
+      {
+        "id": "beg-basic-optimization",
+        "title": "Basic Optimization",
+        "category": "beginner",
+        "order": 8,
+        "description": "Introduction to finding optimal solutions, focusing on unconstrained optimization and gradient-based methods.",
+        "prerequisites": ["beg-derivatives", "beg-linear-algebra-fundamentals"],
+        "relatedTopics": [
+          "beg-derivatives",
+          "beg-linear-algebra-fundamentals",
+          "int-gradient-descent-advanced",
+          "int-optimization-methods"
+        ],
+        "estimatedReadingTime": "4 hours",
+        "learningObjectives": [
+          "Understand optimization problems and terminology",
+          "Find local and global minima/maxima",
+          "Apply gradient descent algorithm",
+          "Understand convergence criteria",
+          "Recognize common optimization challenges"
+        ],
+        "keyConcepts": [
+          "Objective functions (cost/loss functions)",
+          "Local vs. global optima",
+          "Convex and non-convex functions",
+          "Gradient descent: x_{t+1} = x_t - α∇f(x_t)",
+          "Learning rate selection",
+          "Convergence criteria",
+          "Stochastic gradient descent (SGD)",
+          "Batch vs. mini-batch gradient descent"
+        ],
+        "mlApplications": [
+          "Training machine learning models",
+          "Minimizing loss functions",
+          "Hyperparameter tuning",
+          "Understanding optimization landscapes"
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "int-multivariate-calculus",
+        "title": "Multivariate Calculus",
+        "category": "intermediate",
+        "order": 1,
+        "description": "Calculus of functions with multiple variables, essential for understanding high-dimensional optimization in ML.",
+        "prerequisites": ["beg-derivatives", "beg-integrals"],
+        "relatedTopics": [
+          "beg-derivatives",
+          "beg-integrals",
+          "int-gradient-descent-advanced",
+          "int-optimization-methods",
+          "adv-tensor-calculus"
+        ],
+        "estimatedReadingTime": "6 hours",
+        "learningObjectives": [
+          "Compute partial derivatives and gradients",
+          "Understand directional derivatives",
+          "Apply the chain rule in multiple dimensions",
+          "Find critical points and classify them",
+          "Understand constrained optimization with Lagrange multipliers"
+        ],
+        "keyConcepts": [
+          "Partial derivatives: ∂f/∂x_i",
+          "Gradient vector: ∇f = [∂f/∂x₁, ..., ∂f/∂xₙ]",
+          "Directional derivatives",
+          "Hessian matrix: H_{ij} = ∂²f/∂x_i∂x_j",
+          "Jacobian matrix",
+          "Chain rule in multiple dimensions",
+          "Critical points and classification",
+          "Lagrange multipliers for constrained optimization"
+        ],
+        "mlApplications": [
+          "Computing gradients for neural network training",
+          "Understanding backpropagation in multi-layer networks",
+          "Optimization in high-dimensional parameter spaces",
+          "Understanding curvature of loss surfaces"
+        ]
+      },
+      {
+        "id": "int-advanced-linear-algebra",
+        "title": "Advanced Linear Algebra",
+        "category": "intermediate",
+        "order": 2,
+        "description": "Eigenvalues, eigenvectors, matrix decompositions, and their applications in ML algorithms.",
+        "prerequisites": ["beg-linear-algebra-fundamentals"],
+        "relatedTopics": [
+          "beg-linear-algebra-fundamentals",
+          "int-manifold-learning",
+          "adv-graph-theory",
+          "adv-advanced-linear-algebra"
+        ],
+        "estimatedReadingTime": "7 hours",
+        "learningObjectives": [
+          "Understand eigenvalues and eigenvectors",
+          "Apply matrix decompositions (SVD, QR, Cholesky)",
+          "Understand positive definite matrices",
+          "Apply linear algebra to dimensionality reduction",
+          "Understand matrix norms and conditioning"
+        ],
+        "keyConcepts": [
+          "Eigenvalues and eigenvectors: Av = λv",
+          "Characteristic polynomial",
+          "Diagonalization",
+          "Singular Value Decomposition (SVD): A = UΣV^T",
+          "QR decomposition",
+          "Cholesky decomposition",
+          "Positive definite and positive semidefinite matrices",
+          "Matrix norms",
+          "Condition number",
+          "Pseudoinverse"
+        ],
+        "mlApplications": [
+          "Principal Component Analysis (PCA)",
+          "Understanding neural network weight matrices",
+          "Matrix factorization for recommendation systems",
+          "Understanding covariance matrices",
+          "Dimensionality reduction techniques"
+        ]
+      },
+      {
+        "id": "int-probability-distributions",
+        "title": "Probability Distributions",
+        "category": "intermediate",
+        "order": 3,
+        "description": "Common probability distributions and their properties, essential for probabilistic ML models.",
+        "prerequisites": ["beg-probability-basics", "beg-statistics-basics"],
+        "relatedTopics": [
+          "beg-probability-basics",
+          "beg-statistics-basics",
+          "int-statistical-inference",
+          "int-information-theory-basics",
+          "adv-advanced-probability"
+        ],
+        "estimatedReadingTime": "6 hours",
+        "learningObjectives": [
+          "Understand common discrete and continuous distributions",
+          "Compute moments and properties of distributions",
+          "Apply distributions to ML problems",
+          "Understand distribution relationships and transformations",
+          "Work with multivariate distributions"
+        ],
+        "keyConcepts": [
+          "Bernoulli distribution",
+          "Binomial distribution",
+          "Poisson distribution",
+          "Uniform distribution",
+          "Normal (Gaussian) distribution: N(μ, σ²)",
+          "Exponential distribution",
+          "Gamma and Beta distributions",
+          "Chi-squared distribution",
+          "Student's t-distribution",
+          "Multivariate normal distribution",
+          "Moment generating functions"
+        ],
+        "mlApplications": [
+          "Modeling data distributions",
+          "Understanding noise in ML models",
+          "Bayesian inference",
+          "Probabilistic classifiers",
+          "Understanding assumptions in statistical models"
+        ]
+      },
+      {
+        "id": "int-statistical-inference",
+        "title": "Statistical Inference",
+        "category": "intermediate",
+        "order": 4,
+        "description": "Methods for drawing conclusions about populations from samples, fundamental for ML model evaluation.",
+        "prerequisites": ["beg-statistics-basics", "int-probability-distributions"],
+        "relatedTopics": [
+          "beg-statistics-basics",
+          "int-probability-distributions",
+          "int-hypothesis-testing",
+          "adv-bayesian-inference"
+        ],
+        "estimatedReadingTime": "5 hours",
+        "learningObjectives": [
+          "Understand point estimation methods",
+          "Compute and interpret confidence intervals",
+          "Understand hypothesis testing framework",
+          "Apply maximum likelihood estimation",
+          "Understand Bayesian inference basics"
+        ],
+        "keyConcepts": [
+          "Point estimation (MLE, method of moments)",
+          "Maximum Likelihood Estimation (MLE)",
+          "Bias and variance of estimators",
+          "Confidence intervals",
+          "Hypothesis testing framework",
+          "p-values and significance levels",
+          "Type I and Type II errors",
+          "Power of a test",
+          "Bayesian vs. frequentist approaches"
+        ],
+        "mlApplications": [
+          "Estimating model parameters",
+          "Evaluating model performance with confidence",
+          "A/B testing for ML systems",
+          "Understanding uncertainty in predictions",
+          "Model selection and comparison"
+        ]
+      },
+      {
+        "id": "int-hypothesis-testing",
+        "title": "Hypothesis Testing",
+        "category": "intermediate",
+        "order": 5,
+        "description": "Statistical testing methods for making decisions based on data, essential for ML model validation.",
+        "prerequisites": ["int-statistical-inference"],
+        "relatedTopics": [
+          "int-statistical-inference",
+          "int-regression-analysis"
+        ],
+        "estimatedReadingTime": "4 hours",
+        "learningObjectives": [
+          "Understand hypothesis testing framework",
+          "Perform common statistical tests",
+          "Interpret test results correctly",
+          "Understand multiple testing corrections",
+          "Apply testing to ML model evaluation"
+        ],
+        "keyConcepts": [
+          "Null and alternative hypotheses",
+          "Test statistics",
+          "p-values",
+          "Significance level (α)",
+          "Type I and Type II errors",
+          "Power analysis",
+          "t-tests (one-sample, two-sample, paired)",
+          "ANOVA",
+          "Chi-square tests",
+          "Multiple testing corrections (Bonferroni, FDR)"
+        ],
+        "mlApplications": [
+          "Comparing model performance",
+          "Feature selection",
+          "A/B testing for ML systems",
+          "Validating experimental results",
+          "Statistical significance in model improvements"
+        ]
+      },
+      {
+        "id": "int-regression-analysis",
+        "title": "Regression Analysis",
+        "category": "intermediate",
+        "order": 6,
+        "description": "Linear and non-linear regression methods for modeling relationships between variables.",
+        "prerequisites": ["beg-statistics-basics", "beg-basic-optimization"],
+        "relatedTopics": [
+          "beg-statistics-basics",
+          "beg-basic-optimization",
+          "int-optimization-methods"
+        ],
+        "estimatedReadingTime": "5 hours",
+        "learningObjectives": [
+          "Understand simple and multiple linear regression",
+          "Fit regression models using least squares",
+          "Interpret regression coefficients and diagnostics",
+          "Understand assumptions and limitations",
+          "Apply regularization techniques"
+        ],
+        "keyConcepts": [
+          "Simple linear regression",
+          "Multiple linear regression: y = Xβ + ε",
+          "Ordinary Least Squares (OLS)",
+          "R-squared and adjusted R-squared",
+          "Residual analysis",
+          "Assumptions of linear regression",
+          "Multicollinearity",
+          "Polynomial regression",
+          "Regularization (Ridge, Lasso, Elastic Net)",
+          "Logistic regression"
+        ],
+        "mlApplications": [
+          "Predictive modeling",
+          "Feature importance analysis",
+          "Understanding relationships between variables",
+          "Baseline models for comparison",
+          "Regularization to prevent overfitting"
+        ]
+      },
+      {
+        "id": "int-gradient-descent-advanced",
+        "title": "Gradient Descent Advanced",
+        "category": "intermediate",
+        "order": 7,
+        "description": "Advanced optimization techniques and variations of gradient descent for training ML models.",
+        "prerequisites": ["beg-basic-optimization", "int-multivariate-calculus"],
+        "relatedTopics": [
+          "beg-basic-optimization",
+          "int-multivariate-calculus",
+          "int-optimization-methods",
+          "adv-advanced-optimization"
+        ],
+        "estimatedReadingTime": "5 hours",
+        "learningObjectives": [
+          "Understand momentum-based methods",
+          "Apply adaptive learning rate algorithms",
+          "Understand second-order optimization methods",
+          "Handle optimization challenges",
+          "Choose appropriate optimizers for different problems"
+        ],
+        "keyConcepts": [
+          "Momentum and Nesterov momentum",
+          "Adagrad",
+          "RMSprop",
+          "Adam and AdamW",
+          "Learning rate scheduling",
+          "Batch normalization effects on optimization",
+          "Vanishing and exploding gradients",
+          "Gradient clipping",
+          "Second-order methods (Newton's method, BFGS)"
+        ],
+        "mlApplications": [
+          "Training deep neural networks",
+          "Optimizing complex loss landscapes",
+          "Handling sparse gradients",
+          "Accelerating convergence",
+          "Stabilizing training"
+        ]
+      },
+      {
+        "id": "int-optimization-methods",
+        "title": "Optimization Methods",
+        "category": "intermediate",
+        "order": 8,
+        "description": "Comprehensive overview of optimization techniques beyond gradient descent, including constrained optimization.",
+        "prerequisites": ["beg-basic-optimization", "int-multivariate-calculus"],
+        "relatedTopics": [
+          "beg-basic-optimization",
+          "int-multivariate-calculus",
+          "int-gradient-descent-advanced",
+          "adv-advanced-optimization"
+        ],
+        "estimatedReadingTime": "6 hours",
+        "learningObjectives": [
+          "Understand convex optimization theory",
+          "Apply constrained optimization techniques",
+          "Understand duality theory",
+          "Apply optimization to ML problems",
+          "Recognize and handle non-convex optimization"
+        ],
+        "keyConcepts": [
+          "Convex sets and functions",
+          "Convex optimization problems",
+          "KKT conditions",
+          "Lagrangian duality",
+          "Primal and dual problems",
+          "Constrained optimization methods",
+          "Quadratic programming",
+          "Interior point methods",
+          "Subgradient methods",
+          "Proximal algorithms"
+        ],
+        "mlApplications": [
+          "Support Vector Machines (SVM)",
+          "Training with constraints",
+          "Understanding dual formulations",
+          "Regularization as constrained optimization",
+          "Optimization in probabilistic models"
+        ]
+      },
+      {
+        "id": "int-information-theory-basics",
+        "title": "Information Theory Basics",
+        "category": "intermediate",
+        "order": 9,
+        "description": "Fundamental concepts of information theory applied to ML, including entropy and mutual information.",
+        "prerequisites": ["int-probability-distributions"],
+        "relatedTopics": [
+          "int-probability-distributions",
+          "adv-bayesian-inference"
+        ],
+        "estimatedReadingTime": "4 hours",
+        "learningObjectives": [
+          "Understand entropy and information content",
+          "Compute mutual information",
+          "Apply information theory to feature selection",
+          "Understand KL divergence and its applications",
+          "Use information theory in ML algorithms"
+        ],
+        "keyConcepts": [
+          "Entropy: H(X) = -∑ p(x) log p(x)",
+          "Joint entropy and conditional entropy",
+          "Mutual information: I(X;Y) = H(X) - H(X|Y)",
+          "Kullback-Leibler (KL) divergence: D_KL(P||Q)",
+          "Cross-entropy loss",
+          "Information gain",
+          "Channel capacity basics"
+        ],
+        "mlApplications": [
+          "Cross-entropy loss in classification",
+          "Feature selection using mutual information",
+          "Understanding model capacity",
+          "Variational autoencoders",
+          "Information bottleneck principle"
+        ]
+      }
+    ],
+    "advanced": [
+      {
+        "id": "adv-measure-theory",
+        "title": "Measure Theory",
+        "category": "advanced",
+        "order": 1,
+        "description": "Rigorous foundation for probability theory and integration, essential for understanding advanced probabilistic ML.",
+        "prerequisites": ["int-probability-distributions", "beg-integrals"],
+        "relatedTopics": [
+          "int-probability-distributions",
+          "beg-integrals",
+          "adv-advanced-probability",
+          "adv-functional-analysis-basics"
+        ],
+        "estimatedReadingTime": "8 hours",
+        "learningObjectives": [
+          "Understand sigma-algebras and measurable spaces",
+          "Define measures and probability measures",
+          "Understand Lebesgue integration",
+          "Work with measurable functions",
+          "Understand convergence theorems"
+        ],
+        "keyConcepts": [
+          "Sigma-algebras and Borel sets",
+          "Measures and probability measures",
+          "Lebesgue measure",
+          "Measurable functions",
+          "Lebesgue integration vs. Riemann integration",
+          "Monotone convergence theorem",
+          "Dominated convergence theorem",
+          "Fatou's lemma",
+          "Product measures",
+          "Conditional expectation (measure-theoretic)"
+        ],
+        "mlApplications": [
+          "Rigorous foundation for probabilistic models",
+          "Understanding continuous probability spaces",
+          "Theoretical analysis of ML algorithms",
+          "Advanced Bayesian methods",
+          "Understanding stochastic processes"
+        ]
+      },
+      {
+        "id": "adv-advanced-probability",
+        "title": "Advanced Probability",
+        "category": "advanced",
+        "order": 2,
+        "description": "Advanced probabilistic concepts including limit theorems, martingales, and stochastic calculus.",
+        "prerequisites": ["int-probability-distributions", "adv-measure-theory"],
+        "relatedTopics": [
+          "int-probability-distributions",
+          "adv-measure-theory",
+          "adv-stochastic-processes",
+          "adv-bayesian-inference"
+        ],
+        "estimatedReadingTime": "7 hours",
+        "learningObjectives": [
+          "Understand laws of large numbers",
+          "Apply central limit theorem variants",
+          "Understand martingales and their properties",
+          "Work with stochastic integrals",
+          "Understand concentration inequalities"
+        ],
+        "keyConcepts": [
+          "Strong and weak laws of large numbers",
+          "Central Limit Theorem (CLT) and variants",
+          "Martingales and stopping times",
+          "Martingale convergence theorems",
+          "Concentration inequalities (Hoeffding, Azuma, McDiarmid)",
+          "Large deviation theory",
+          "Stochastic processes basics",
+          "Brownian motion",
+          "Itô calculus basics"
+        ],
+        "mlApplications": [
+          "Theoretical guarantees for ML algorithms",
+          "Understanding generalization bounds",
+          "Analyzing stochastic optimization",
+          "Reinforcement learning theory",
+          "Understanding bandit algorithms"
+        ]
+      },
+      {
+        "id": "adv-stochastic-processes",
+        "title": "Stochastic Processes",
+        "category": "advanced",
+        "order": 3,
+        "description": "Mathematical models for systems that evolve randomly over time, essential for time series and RL.",
+        "prerequisites": ["adv-advanced-probability"],
+        "relatedTopics": [
+          "adv-advanced-probability",
+          "adv-bayesian-inference",
+          "adv-differential-equations"
+        ],
+        "estimatedReadingTime": "8 hours",
+        "learningObjectives": [
+          "Understand Markov chains and their properties",
+          "Work with continuous-time processes",
+          "Understand Poisson processes",
+          "Apply stochastic processes to ML",
+          "Understand stationary distributions"
+        ],
+        "keyConcepts": [
+          "Markov chains (discrete and continuous time)",
+          "Transition matrices and probabilities",
+          "Stationary distributions",
+          "Ergodicity",
+          "Poisson processes",
+          "Brownian motion and Wiener process",
+          "Gaussian processes",
+          "Hidden Markov Models (HMMs)",
+          "Martingales in stochastic processes",
+          "Stochastic differential equations"
+        ],
+        "mlApplications": [
+          "Time series analysis and forecasting",
+          "Reinforcement learning (MDPs)",
+          "Gaussian processes for regression",
+          "Hidden Markov Models for sequence modeling",
+          "Understanding stochastic optimization"
+        ]
+      },
+      {
+        "id": "adv-bayesian-inference",
+        "title": "Bayesian Inference",
+        "category": "advanced",
+        "order": 4,
+        "description": "Advanced Bayesian methods for probabilistic modeling and inference in ML.",
+        "prerequisites": ["int-statistical-inference", "adv-advanced-probability"],
+        "relatedTopics": [
+          "int-statistical-inference",
+          "adv-advanced-probability",
+          "int-information-theory-basics",
+          "adv-advanced-optimization"
+        ],
+        "estimatedReadingTime": "7 hours",
+        "learningObjectives": [
+          "Understand Bayesian modeling framework",
+          "Apply conjugate priors",
+          "Understand MCMC methods",
+          "Apply variational inference",
+          "Work with hierarchical models"
+        ],
+        "keyConcepts": [
+          "Bayes' theorem in inference",
+          "Prior, likelihood, and posterior distributions",
+          "Conjugate priors",
+          "Posterior predictive distributions",
+          "Markov Chain Monte Carlo (MCMC)",
+          "Metropolis-Hastings algorithm",
+          "Gibbs sampling",
+          "Variational inference",
+          "Expectation-Maximization (EM) algorithm",
+          "Hierarchical Bayesian models"
+        ],
+        "mlApplications": [
+          "Bayesian neural networks",
+          "Probabilistic programming",
+          "Uncertainty quantification",
+          "Active learning",
+          "Hyperparameter optimization"
+        ]
+      },
+      {
+        "id": "adv-advanced-optimization",
+        "title": "Advanced Optimization",
+        "category": "advanced",
+        "order": 5,
+        "description": "Convex optimization, non-convex optimization, and specialized optimization techniques for ML.",
+        "prerequisites": ["int-optimization-methods", "int-multivariate-calculus"],
+        "relatedTopics": [
+          "int-optimization-methods",
+          "int-multivariate-calculus",
+          "adv-functional-analysis-basics"
+        ],
+        "estimatedReadingTime": "8 hours",
+        "learningObjectives": [
+          "Understand convex optimization theory deeply",
+          "Apply advanced first-order methods",
+          "Understand second-order methods",
+          "Handle non-convex optimization",
+          "Apply optimization to specific ML problems"
+        ],
+        "keyConcepts": [
+          "Convex sets and functions (advanced)",
+          "Duality theory (KKT, Slater's condition)",
+          "Proximal operators and proximal gradient methods",
+          "Accelerated gradient methods (Nesterov)",
+          "Coordinate descent",
+          "Alternating direction method of multipliers (ADMM)",
+          "Stochastic optimization theory",
+          "Non-convex optimization landscape analysis",
+          "Saddle point escaping methods",
+          "Distributed optimization"
+        ],
+        "mlApplications": [
+          "Training large-scale models",
+          "Sparse optimization (L1 regularization)",
+          "Distributed training",
+          "Understanding optimization in deep learning",
+          "Specialized optimizers for specific problems"
+        ]
+      },
+      {
+        "id": "adv-manifold-learning",
+        "title": "Manifold Learning",
+        "category": "advanced",
+        "order": 6,
+        "description": "Dimensionality reduction and nonlinear structure learning using manifold theory.",
+        "prerequisites": ["int-advanced-linear-algebra", "int-multivariate-calculus"],
+        "relatedTopics": [
+          "int-advanced-linear-algebra",
+          "int-multivariate-calculus",
+          "adv-tensor-calculus"
+        ],
+        "estimatedReadingTime": "7 hours",
+        "learningObjectives": [
+          "Understand manifold theory basics",
+          "Apply nonlinear dimensionality reduction",
+          "Understand geometric deep learning",
+          "Work with Riemannian manifolds",
+          "Apply manifold learning to ML"
+        ],
+        "keyConcepts": [
+          "Manifolds and tangent spaces",
+          "Riemannian metrics",
+          "Geodesics and exponential maps",
+          "Isomap and LLE",
+          "t-SNE and UMAP",
+          "Autoencoders for manifold learning",
+          "Geometric deep learning",
+          "Manifold regularization",
+          "Graph-based manifold learning"
+        ],
+        "mlApplications": [
+          "Nonlinear dimensionality reduction",
+          "Data visualization",
+          "Understanding data geometry",
+          "Geometric deep learning",
+          "Manifold regularization in semi-supervised learning"
+        ]
+      },
+      {
+        "id": "adv-tensor-calculus",
+        "title": "Tensor Calculus",
+        "category": "advanced",
+        "order": 7,
+        "description": "Multilinear algebra and tensor operations for understanding modern ML architectures.",
+        "prerequisites": ["int-multivariate-calculus", "int-advanced-linear-algebra"],
+        "relatedTopics": [
+          "int-multivariate-calculus",
+          "int-advanced-linear-algebra",
+          "adv-advanced-linear-algebra"
+        ],
+        "estimatedReadingTime": "6 hours",
+        "learningObjectives": [
+          "Understand tensors and tensor operations",
+          "Work with tensor decompositions",
+          "Apply tensor calculus to ML",
+          "Understand tensor networks",
+          "Compute tensor derivatives"
+        ],
+        "keyConcepts": [
+          "Tensors and tensor notation",
+          "Tensor products and contractions",
+          "Tensor decompositions (CP, Tucker)",
+          "Tensor eigenvalue problems",
+          "Tensor networks",
+          "Tensor derivatives and gradients",
+          "Higher-order moments",
+          "Tensor regression",
+          "Tensor completion"
+        ],
+        "mlApplications": [
+          "Deep learning with tensors (CNNs, RNNs)",
+          "Tensor factorization for recommendation",
+          "Understanding attention mechanisms",
+          "Tensor completion for missing data",
+          "Multi-modal learning"
+        ]
+      },
+      {
+        "id": "adv-graph-theory",
+        "title": "Graph Theory",
+        "category": "advanced",
+        "order": 8,
+        "description": "Graph theory fundamentals and applications to ML, including graph neural networks.",
+        "prerequisites": ["int-advanced-linear-algebra"],
+        "relatedTopics": [
+          "int-advanced-linear-algebra",
+          "adv-manifold-learning",
+          "adv-advanced-linear-algebra"
+        ],
+        "estimatedReadingTime": "6 hours",
+        "learningObjectives": [
+          "Understand graph theory fundamentals",
+          "Work with graph representations",
+          "Apply graph algorithms",
+          "Understand spectral graph theory",
+          "Apply graph theory to ML"
+        ],
+        "keyConcepts": [
+          "Graphs, vertices, and edges",
+          "Graph representations (adjacency matrix, incidence matrix)",
+          "Graph properties (degree, connectivity, paths)",
+          "Graph algorithms (BFS, DFS, shortest paths)",
+          "Spectral graph theory",
+          "Graph Laplacian",
+          "Graph neural networks",
+          "Graph embeddings",
+          "Community detection"
+        ],
+        "mlApplications": [
+          "Graph neural networks",
+          "Social network analysis",
+          "Knowledge graphs",
+          "Molecular property prediction",
+          "Recommendation systems with graph data"
+        ]
+      },
+      {
+        "id": "adv-advanced-linear-algebra",
+        "title": "Advanced Linear Algebra",
+        "category": "advanced",
+        "order": 9,
+        "description": "Deep dive into linear algebra topics relevant to advanced ML and research.",
+        "prerequisites": ["int-advanced-linear-algebra"],
+        "relatedTopics": [
+          "int-advanced-linear-algebra",
+          "adv-tensor-calculus",
+          "adv-functional-analysis-basics"
+        ],
+        "estimatedReadingTime": "7 hours",
+        "learningObjectives": [
+          "Understand advanced matrix decompositions",
+          "Work with structured matrices",
+          "Understand randomized linear algebra",
+          "Apply linear algebra to ML research",
+          "Understand numerical linear algebra"
+        ],
+        "keyConcepts": [
+          "Advanced matrix decompositions (Schur, Jordan)",
+          "Structured matrices (Toeplitz, circulant, sparse)",
+          "Randomized SVD and matrix approximation",
+          "Matrix functions and exponentials",
+          "Kronecker products",
+          "Tensor products",
+          "Perturbation theory",
+          "Numerical stability and conditioning",
+          "Iterative methods for linear systems",
+          "Linear algebra in optimization"
+        ],
+        "mlApplications": [
+          "Efficient large-scale computations",
+          "Understanding attention mechanisms",
+          "Fast Fourier transform applications",
+          "Numerical stability in training",
+          "Research in linear algebra for ML"
+        ]
+      },
+      {
+        "id": "adv-functional-analysis-basics",
+        "title": "Functional Analysis Basics",
+        "category": "advanced",
+        "order": 10,
+        "description": "Introduction to functional analysis and its applications to ML and kernel methods.",
+        "prerequisites": ["int-advanced-linear-algebra", "adv-measure-theory"],
+        "relatedTopics": [
+          "int-advanced-linear-algebra",
+          "adv-measure-theory",
+          "adv-advanced-optimization"
+        ],
+        "estimatedReadingTime": "8 hours",
+        "learningObjectives": [
+          "Understand function spaces and norms",
+          "Work with Hilbert and Banach spaces",
+          "Understand operators and spectral theory",
+          "Apply functional analysis to kernel methods",
+          "Understand reproducing kernel Hilbert spaces"
+        ],
+        "keyConcepts": [
+          "Normed vector spaces",
+          "Banach spaces and Hilbert spaces",
+          "Inner product spaces",
+          "Linear operators and functionals",
+          "Spectral theory for operators",
+          "Reproducing Kernel Hilbert Spaces (RKHS)",
+          "Kernel methods",
+          "Mercer's theorem",
+          "Functional derivatives",
+          "Variational methods"
+        ],
+        "mlApplications": [
+          "Kernel methods (SVM, kernel PCA)",
+          "Gaussian processes",
+          "Understanding neural network function spaces",
+          "Representer theorem",
+          "Understanding infinite-dimensional models"
+        ]
+      },
+      {
+        "id": "adv-differential-equations",
+        "title": "Differential Equations",
+        "category": "advanced",
+        "order": 11,
+        "description": "Ordinary and partial differential equations and their applications to ML and neural ODEs.",
+        "prerequisites": ["int-multivariate-calculus", "beg-integrals"],
+        "relatedTopics": [
+          "int-multivariate-calculus",
+          "beg-integrals",
+          "adv-stochastic-processes"
+        ],
+        "estimatedReadingTime": "6 hours",
+        "learningObjectives": [
+          "Solve ordinary differential equations",
+          "Understand partial differential equations basics",
+          "Apply differential equations to ML",
+          "Understand neural ODEs",
+          "Work with continuous-time models"
+        ],
+        "keyConcepts": [
+          "First-order ODEs",
+          "Higher-order ODEs",
+          "Systems of ODEs",
+          "Linear ODEs and solutions",
+          "PDE basics (heat equation, wave equation)",
+          "Boundary value problems",
+          "Numerical methods for ODEs/PDEs",
+          "Neural ODEs",
+          "Continuous-time models",
+          "Stability analysis"
+        ],
+        "mlApplications": [
+          "Neural ODEs for continuous-depth networks",
+          "Understanding gradient flow",
+          "Continuous-time generative models",
+          "Physics-informed neural networks",
+          "Time series modeling with differential equations"
+        ]
+      }
+    ]
+  },
+  "categories": {
+    "beginner": {
+      "id": "beginner",
+      "title": "Beginner Level",
+      "description": "Foundational mathematics for ML/AI engineers",
+      "estimatedTime": "3-4 months",
+      "topicCount": 8,
+      "totalReadingTime": "35 hours"
+    },
+    "intermediate": {
+      "id": "intermediate",
+      "title": "Intermediate Level",
+      "description": "Core ML/AI mathematics",
+      "estimatedTime": "4-6 months",
+      "topicCount": 9,
+      "totalReadingTime": "48 hours"
+    },
+    "advanced": {
+      "id": "advanced",
+      "title": "Advanced Level",
+      "description": "Specialized ML/AI mathematics",
+      "estimatedTime": "6-9 months",
+      "topicCount": 11,
+      "totalReadingTime": "71 hours"
+    }
+  },
+  "topicIndex": {
+    "byId": {
+      "beg-basic-algebra": {
+        "category": "beginner",
+        "order": 1
+      },
+      "beg-functions-graphs": {
+        "category": "beginner",
+        "order": 2
+      },
+      "beg-derivatives": {
+        "category": "beginner",
+        "order": 3
+      },
+      "beg-integrals": {
+        "category": "beginner",
+        "order": 4
+      },
+      "beg-probability-basics": {
+        "category": "beginner",
+        "order": 5
+      },
+      "beg-statistics-basics": {
+        "category": "beginner",
+        "order": 6
+      },
+      "beg-linear-algebra-fundamentals": {
+        "category": "beginner",
+        "order": 7
+      },
+      "beg-basic-optimization": {
+        "category": "beginner",
+        "order": 8
+      },
+      "int-multivariate-calculus": {
+        "category": "intermediate",
+        "order": 1
+      },
+      "int-advanced-linear-algebra": {
+        "category": "intermediate",
+        "order": 2
+      },
+      "int-probability-distributions": {
+        "category": "intermediate",
+        "order": 3
+      },
+      "int-statistical-inference": {
+        "category": "intermediate",
+        "order": 4
+      },
+      "int-hypothesis-testing": {
+        "category": "intermediate",
+        "order": 5
+      },
+      "int-regression-analysis": {
+        "category": "intermediate",
+        "order": 6
+      },
+      "int-gradient-descent-advanced": {
+        "category": "intermediate",
+        "order": 7
+      },
+      "int-optimization-methods": {
+        "category": "intermediate",
+        "order": 8
+      },
+      "int-information-theory-basics": {
+        "category": "intermediate",
+        "order": 9
+      },
+      "adv-measure-theory": {
+        "category": "advanced",
+        "order": 1
+      },
+      "adv-advanced-probability": {
+        "category": "advanced",
+        "order": 2
+      },
+      "adv-stochastic-processes": {
+        "category": "advanced",
+        "order": 3
+      },
+      "adv-bayesian-inference": {
+        "category": "advanced",
+        "order": 4
+      },
+      "adv-advanced-optimization": {
+        "category": "advanced",
+        "order": 5
+      },
+      "adv-manifold-learning": {
+        "category": "advanced",
+        "order": 6
+      },
+      "adv-tensor-calculus": {
+        "category": "advanced",
+        "order": 7
+      },
+      "adv-graph-theory": {
+        "category": "advanced",
+        "order": 8
+      },
+      "adv-advanced-linear-algebra": {
+        "category": "advanced",
+        "order": 9
+      },
+      "adv-functional-analysis-basics": {
+        "category": "advanced",
+        "order": 10
+      },
+      "adv-differential-equations": {
+        "category": "advanced",
+        "order": 11
+      }
+    }
+  }
+}

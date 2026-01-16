@@ -1,0 +1,15 @@
+# CNAME Template for Custom Domain
+
+# To use a custom domain with your GitHub Pages site:
+
+# 1. Rename this file from "CNAME.template" to "CNAME" (remove the .template extension)
+# 2. Replace "docs.yourdomain.com" with your actual custom domain
+# 3. Commit and push the file to your repository
+# 4. Configure DNS records for your domain (see DEPLOYMENT.md for details)
+
+# Example custom domains:
+# - Subdomain: docs.yourdomain.com
+# - Root domain: yourdomain.com
+
+# Enter your custom domain below:
+docs.yourdomain.com
